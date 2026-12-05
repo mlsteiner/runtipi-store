@@ -26,7 +26,7 @@
       {
           "type": "password",
           "label": "JWT Secret",
-          "max": 32,
+          "max": 64,
           "min": 32,
           "required": true,
           "env_variable": "JWT_SECRET"
@@ -34,7 +34,7 @@
       {
           "type": "password",
           "label": "Cookie Secret",
-          "max": 32,
+          "max": 64,
           "min": 32,
           "required": true,
           "env_variable": "COOKIE_SECRET"
