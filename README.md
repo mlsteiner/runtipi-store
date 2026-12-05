@@ -13,12 +13,12 @@ My personal app store for the [Runtipi](https://runtipi.io) platform.
 | [Scrob](https://scrob.app) | v2.40.0 | Your media. Tracked your way. Sync with Jellyfin, Plex, and Emby. Track watch history, ratings, and lists. Your own private Letterboxd + Trakt. | [Github](https://github.com/ellite/scrob) |
 | [Sportarr](https://sportarr.net) | v4.1.5.1115 | Sports PVR for usenet and torrents. Like Sonarr & Radarr but for sports events. | [Github](https://github.com/Sportarr/Sportarr) |
 
-## Unavailable Apps
-| App | Version | Description | Source |
-| --- | :---: | --- | --- |
-| [Grimmory](https://grimmory.org) | v3.5.1 | A self-hosted library for your ebooks, comics, and audiobooks. | [Github](https://github.com/grimmory-tools/grimmory) |
-| [Scanopy]() | v |  | [Github]() |
-| [Tracearr]() | v |  | [Github]() |
+## Unavailable Apps ( Installs fail )
+| App | Version | Latest Release | Description | Source |
+| --- | :---: | :---: | --- | --- |
+| [Grimmory](https://grimmory.org) | v3.5.1 |  | A self-hosted library for your ebooks, comics, and audiobooks. | [Github](https://github.com/grimmory-tools/grimmory) |
+| [Scanopy](https://scanopy.net/) | v0.12.4 | ![GitHub release](https://img.shields.io/github/v/release/scanopy/scanopy?style=for-the-badge) | Network diagrams that update themselves | [Github](https://github.com/scanopy/scanopy) |
+| [Tracearr](https://tracearr.com/) | v3.3.0 |  | Real-time monitoring for Plex, Jellyfin, and Emby servers. Track streams, analyze playback, and detect account sharing from a single dashboard. | [Github](https://github.com/connorgallopo/tracearr) |
 
 ## Retired Apps ( Available from other stores )
 | App | Store | Description | Source |
