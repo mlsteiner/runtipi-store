@@ -14,14 +14,6 @@ My personal app store for the [Runtipi](https://runtipi.io) platform.
 | [Sportarr](https://sportarr.net) | v4.1.5.1115 | Sports PVR for usenet and torrents. Like Sonarr & Radarr but for sports events. | [Github](https://github.com/Sportarr/Sportarr) |
 
 ## Unavailable Apps
-
-This repository is intended to serve as a template for creating your own app store. Follow these steps to get started:
-
-1. Click the "Use this template" button to create a new repository based on this template
-2. Customize the apps or add your own app folders in the `apps/` directory
-3. Test your app store by using it with Runtipi
-
-## Documentation
-
-For detailed instructions on creating your own app store, please refer to the official guide:
-[Create Your Own App Store Guide](https://runtipi.io/docs/guides/create-your-own-app-store)
+| App | Version | Description | Source |
+| --- | :---: | --- | --- |
+| [Grimmory](https://grimmory.org) | v3.5.1 | A self-hosted library for your ebooks, comics, and audiobooks. | [Github](https://github.com/grimmory-tools/grimmory) |
