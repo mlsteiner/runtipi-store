@@ -3,9 +3,9 @@
 My personal app store for the [Runtipi](https://runtipi.io) platform.
 
 ## Available Apps
-| Apps | Description | Website |
+| Apps | Description | Source |
 | ----- | ------- | ------- |
-| Crosswatch | Connect your providers, track what you watch, keep everything in sync and protect your data. All in one self-hosted hub. | [Crosswatch](https://crosswatch.app) |
+| [Crosswatch](https://crosswatch.app) | Connect your providers, track what you watch, keep everything in sync and protect your data. All in one self-hosted hub. | [Github](https://github.com/cenodude/CrossWatch) |
 
 ## Unavailable Apps
 
