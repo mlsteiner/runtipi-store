@@ -17,3 +17,10 @@ My personal app store for the [Runtipi](https://runtipi.io) platform.
 | App | Version | Description | Source |
 | --- | :---: | --- | --- |
 | [Grimmory](https://grimmory.org) | v3.5.1 | A self-hosted library for your ebooks, comics, and audiobooks. | [Github](https://github.com/grimmory-tools/grimmory) |
+| [Scanopy]() | v |  | [Github]() |
+| [Tracearr]() | v |  | [Github]() |
+
+## Retired Apps ( Available from other stores )
+| App | Store | Description | Source |
+| --- | :---: | --- | --- |
+| [Zerobyte](https://zerobyte.app/) | [Steveiliop56](https://github.com/steveiliop56/runtipi-appstore)  | Backup automation for self-hosters. Built on top of restic | [Github](https://github.com/nicotsx/zerobyte) |
