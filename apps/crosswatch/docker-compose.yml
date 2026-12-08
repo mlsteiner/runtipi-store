@@ -1,6 +1,6 @@
 services:
     crosswatch:
-        image: ghcr.io/cenodude/crosswatch:0.10.6
+        image: ghcr.io/cenodude/crosswatch:0.16.1
         container_name: crosswatch
         volumes:
             - ${APP_DATA_DIR}/data/config:/config
