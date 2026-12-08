@@ -1,6 +1,6 @@
 services:
     muxarr:
-        image: ghcr.io/kirovair/muxarr:0.9.9
+        image: ghcr.io/kirovair/muxarr:0.9.23
         container_name: muxarr
         environment:
           - TZ=${TZ}
