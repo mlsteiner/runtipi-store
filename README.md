@@ -24,3 +24,15 @@ My personal app store for the [Runtipi](https://runtipi.io) platform.
 | App | Store | Description | Source |
 | --- | :---: | --- | --- |
 | [Zerobyte](https://zerobyte.app/) | [Steveiliop56](https://github.com/steveiliop56/runtipi-appstore)  | Backup automation for self-hosters. Built on top of restic | [Github](https://github.com/nicotsx/zerobyte) |
+
+## Add this store to Runtipi
+
+Runtipi v4.0.0 and above supports custom app stores.
+
+1.  In your Runtipi dashboard, open Settings and click App Stores
+2.  Click Add App Store
+3.  Paste this repository URL and give the store a name, for example 'Custom App Store'
+```
+https://github.com/mlsteiner/runtipi-store
+```
+4.  Go to Settings, click the refresh stores button, and 'Custom App Store' will appear in your app store list.
