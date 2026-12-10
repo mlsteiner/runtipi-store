@@ -29,7 +29,7 @@ services:
     image: ghcr.io/connorgallopo/tracearr:latest
     container_name: tracearr
     ports:
-      - "${PORT:-3010}:3010"
+      - "${PORT:-3000}:3000"
     environment:
       - NODE_ENV=production
       - HOST=0.0.0.0
