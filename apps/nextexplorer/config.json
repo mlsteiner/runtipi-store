@@ -1,7 +1,7 @@
 {
   "$schema": "https://schemas.runtipi.io/v2/app-info.json",
   "name": "nextExplorer",
-  "id": "next-explorer",
+  "id": "nextexplorer",
   "available": true,
   "short_desc": "Self-hosted file explorer with secure access control.",
   "author": "nxzai",
