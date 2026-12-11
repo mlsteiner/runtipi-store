@@ -1,5 +1,5 @@
 services:
-    nextexplorer:
+    next-explorer:
         image: nxzai/explorer:v4.0.1
         volumes:
             - ${APP_DATA_DIR}/data/nextexplorer/config:/config
