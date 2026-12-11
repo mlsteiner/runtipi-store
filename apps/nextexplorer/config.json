@@ -1,17 +1,18 @@
 {
+  "$schema": "https://schemas.runtipi.io/v2/app-info.json",
   "name": "nextExplorer",
-  "id": "nextexplorer",
+  "id": "next-explorer",
   "available": true,
   "short_desc": "Self-hosted file explorer with secure access control.",
-  "author": "vikramsoni2",
-  "port": 3000,
+  "author": "nxzai",
+  "port": 8847,
   "categories": [
     "utilities"
   ],
   "description": "A modern, self-hosted file explorer with secure access control, polished UX, and a Docker-friendly deployment story.",
   "tipi_version": 23,
   "version": "v4.0.1",
-  "source": "https://github.com/vikramsoni2/nextExplorer",
+  "source": "https://github.com/nxzai/NextExplorer",
   "website": "https://explorer.nxz.ai",
   "exposable": true,
   "supported_architectures": [
@@ -21,5 +22,16 @@
   "created_at": 1766071983092,
   "updated_at": 1794534222000,
   "dynamic_config": true,
-  "form_fields": []
+  "form_fields": [
+    {
+      "env_variable": "APP_SESSION_SECRET",
+      "label": "Session Secret",
+      "type": "random",
+      "required": true,
+      "min": 32,
+      "encoding": "base64",
+      "hint": "Random session secret used to keep user sessions secure"
+    }
+  ],
+  "urn": "tipi://next-explorer"
 }
