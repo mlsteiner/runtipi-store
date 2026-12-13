@@ -13,6 +13,7 @@ services:
       - PUID=1000
       - PGID=1000
       - ARCANE_ENCRYPTION_KEY=${ENCRYPTION_KEY}
+      - ARCANE_DEFAULT_ADMIN_PASSWORD=${DEFAULT_ADMIN_PASSWORD}
       - ARCANE_PROJECTS_DIRECTORY=/opt/docker
     cgroup: host
     restart: unless-stopped

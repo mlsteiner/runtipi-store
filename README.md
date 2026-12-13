@@ -18,6 +18,7 @@ https://github.com/mlsteiner/runtipi-store
 ## Available Apps
 | App | Version | Description | Source |
 | --- | :---: | --- | --- |
+| [Arcane](https://getarcane.app) | v3.3.1 | Modern Docker management, designed for everyone. | [Github](https://github.com/getarcaneapp/arcane) |
 | [Crosswatch](https://crosswatch.app) | v0.16.1 | Connect your providers, track what you watch, keep everything in sync and protect your data. All in one self-hosted hub. | [Github](https://github.com/cenodude/CrossWatch) |
 | [Muxarr](https://muxarr.app) | v0.9.23 | Clean up the audio and subtitle tracks in your media library | [Github](https://github.com/KirovAir/muxarr) |
 | [nextExplorer](https://explorer.nxz.ai) | v4.0.1 | A refined, self-hosted file explorer for teams and homelabs. Keep full control of your data without giving up a great experience. | [Github](https://github.com/nxzai/NextExplorer) |

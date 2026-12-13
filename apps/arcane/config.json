@@ -25,12 +25,12 @@
     },
     {
       "type": "text",
-      "label": "JWT Secret",
-      "max": 100,
-      "min": 32,
-      "hint": "32+ chars (openssl rand -base64 32)",
+      "label": "Inital Admin Password",
+      "max": 128,
+      "min": 12,
+      "hint": "Needs to conform with the Arcane Password Policy: https://getarcane.app/docs/access/account-recovery#password-policy",
       "required": true,
-      "env_variable": "JWT_SECRET"
+      "env_variable": "DEFAULT_ADMIN_PASSWORD"
     }
   ],
   "supported_architectures": ["arm64", "amd64"],
