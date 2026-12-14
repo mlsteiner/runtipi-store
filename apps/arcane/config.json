@@ -25,7 +25,7 @@
     },
     {
       "type": "text",
-      "label": "Inital Admin Password",
+      "label": "Initial Admin Password",
       "max": 128,
       "min": 12,
       "hint": "Needs to conform with the Arcane Password Policy: https://getarcane.app/docs/access/account-recovery#password-policy",

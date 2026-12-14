@@ -1,28 +1,18 @@
-# Arcane Docker
-
-🔐 **Default Credentials**
-Username / Nom d'utilisateur: `arcane`
-Password / Mot de passe: `arcane-admin`
+# Arcane
 
 ### What is Arcane?
 
-Arcane is a modern, self-hosted platform that enables you to manage and deploy your Docker containers through an intuitive web interface. It simplifies container orchestration while maintaining enterprise-grade security and scalability.
+Arcane is a modern, self-hosted web UI for managing Docker and Docker Swarm — think containers, images, volumes, networks, ports, and Compose projects all from one place, plus a typed REST API and a companion CLI. It goes well beyond a basic dashboard: multi-host management via agents, image-update detection with optional auto-update/auto-heal, Trivy vulnerability scanning, GitOps, notifications, and full RBAC with OIDC SSO.
 
 ### Prerequisites
 
-Before deploying Arcane Docker, you must generate authentication keys and tokens to ensure secure communication:
+During installation, Runtipi will request an 'Encryption Key', and an 'Initial Admin Password'.
 
-1. **Generate Authentication Keys**: Create secure API keys for service authentication
-2. **Generate Access Tokens**: Generate JWT tokens or similar authentication tokens for client access
-
-**Generate keys with this command:**
+**An Encryption Key can be generated with the following command:**
 ```bash
-openssl rand -hex 32 && openssl rand -hex 32
+openssl rand -hex 32
 ```
+**Initial Admin Password**
+The Initial Admin Password must comply with the Arcane [Password Policy](https://getarcane.app/docs/access/account-recovery#password-policy)—a string between 12 and 120 characters, with at least one uppercase, one lowercase, a number and a symbol.
 
-### Key Features
-
-- Containerized architecture for easy deployment
-- Secure authentication system
-- Scalable microservices infrastructure
-- Docker Compose ready
+It is recommended you change the password once logged in under the users' Account section.
