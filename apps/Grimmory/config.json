@@ -20,7 +20,7 @@
       "type": "text",
       "label": "Database User",
       "max": 128,
-      "min": 32,
+      "min": 8,
       "hint": "Database User",
       "required": true,
       "env_variable": "DB_USER"
