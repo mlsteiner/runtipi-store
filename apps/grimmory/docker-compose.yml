@@ -14,7 +14,7 @@ services:
       mariadb:
         condition: service_healthy
     ports:
-      - "${SERVER_PORT}:${SERVER_PORT}"
+      - 6060:6060
     volumes:
       - ./data:/app/data
       - ./books:/books
