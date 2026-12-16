@@ -40,9 +40,9 @@ services:
       timeout: 5s
       retries: 10
       
-    x-runtipi:
-        is_main: true
-        internal_port: 6060
+x-runtipi:
+          is_main: true
+          internal_port: 6060
     
 x-runtipi:
     schema_version: 2
