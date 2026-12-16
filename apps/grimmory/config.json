@@ -1,56 +1,56 @@
 {
-  "name": "Grimmory",
-  "id": "grimmory",
-  "available": true,
-  "port": 6060,
-  "description": "Grimmory is a self-hosted library management system for ebooks, comics, and audiobooks. Your books and data stay on your server, with no subscription fees or cloud dependency.",
-  "tipi_version": 2,
-  "version": "3.6.0",
-  "short_desc": "Grimmory is a self-hosted digital library for people who take their reading seriously.",
   "author": "grimmory-tools",
-  "source": "https://github.com/grimmory-tools/grimmory",
-  "website": "https://grimmory.org",
+  "available": true,
   "categories": [
     "media",
     "utilities"
   ],
+  "created_at": 1765746705633,
+  "description": "Grimmory is a self-hosted library management system for ebooks, comics, and audiobooks. Your books and data stay on your server, with no subscription fees or cloud dependency.",
+  "dynamic_config": true,
+  "exposable": true,
   "form_fields": [
-      {
-      "type": "text",
+    {
+      "env_variable": "DB_USER",
+      "hint": "Database User",
       "label": "Database User",
       "max": 128,
       "min": 8,
-      "hint": "Database User",
       "required": true,
-      "env_variable": "DB_USER"
+      "type": "text"
     },
     {
-      "type": "text",
+      "env_variable": "DB_PASSWORD",
+      "hint": "Password",
       "label": "Database User Password",
       "max": 128,
       "min": 12,
-      "hint": "Password",
       "required": true,
-      "env_variable": "DB_PASSWORD"
+      "type": "text"
     },
     {
-      "type": "text",
+      "env_variable": "MYSQL_ROOT_PASSWORD",
+      "hint": "MySQL Password",
       "label": "MySQL Database Password",
       "max": 128,
       "min": 12,
-      "hint": "MySQL Password",
       "required": true,
-      "env_variable": "MYSQL_ROOT_PASSWORD"
+      "type": "text"
     }
   ],
-  "exposable": true,
+  "id": "grimmory",
+  "min_tipi_version": "4.5.0",
+  "name": "Grimmory",
   "no_gui": false,
+  "port": 6060,
+  "short_desc": "Grimmory is a self-hosted digital library for people who take their reading seriously.",
+  "source": "https://github.com/grimmory-tools/grimmory",
   "supported_architectures": [
     "amd64",
     "arm64"
   ],
-  "dynamic_config": true,
-  "min_tipi_version": "4.5.0",
-  "created_at": 1765746705633,
-  "updated_at": 1797389261000
+  "tipi_version": 2,
+  "updated_at": 1797389261000,
+  "version": "3.6.0",
+  "website": "https://grimmory.org"
 }
