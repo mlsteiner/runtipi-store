@@ -1,6 +1,6 @@
 services:
   grimmory:
-    image: grimmory/grimmory:latest
+    image: grimmory/grimmory:v3.6.0
     environment:
       - USER_ID=${UID}
       - GROUP_ID=${GID}
