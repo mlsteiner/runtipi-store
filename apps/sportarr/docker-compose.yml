@@ -1,6 +1,6 @@
 services:
   sportarr:
-    image: sportarr/sportarr:4.1.13.1123
+    image: sportarr/sportarr:4.1.14.1124
     container_name: sportarr
     environment:
       - PUID=1000
@@ -9,7 +9,6 @@ services:
       - TZ=${TZ}  # Optional: set your timezone
     volumes:
       - ${APP_DATA_DIR}/config:/config
-      - /mnt/BX500/media:/data
     ports:
       - 1867:1867
     restart: unless-stopped

@@ -10,8 +10,8 @@
     "utilities"
   ],
   "description": "Like Sonarr & Radarr, but for sports events. Monitors sports leagues, searches your indexers for releases, and handles file renaming, organization, and media server integration.",
-  "tipi_version": 2,
-  "version": "v4.1.13.1123",
+  "tipi_version": 3,
+  "version": "v4.1.14.1124",
   "source": "https://github.com/Sportarr/Sportarr",
   "website": "https://sportarr.net",
   "exposable": true,
@@ -20,7 +20,7 @@
     "amd64"
   ],
   "created_at": 1787875704000,
-  "updated_at": 1797300393000,
+  "updated_at": 1797617059000,
   "dynamic_config": true,
   "form_fields": []
 }
