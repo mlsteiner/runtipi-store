@@ -1,7 +1,7 @@
 services:
   printstash:
     image:
-        -ghcr.io/xiao-villamor/printstash:v0.17.1
+        - ghcr.io/xiao-villamor/printstash:v0.17.1
     restart: unless-stopped
     stop_grace_period: 60s
     logging:
