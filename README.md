@@ -18,7 +18,7 @@ https://github.com/mlsteiner/runtipi-store
 ## Available Apps
 | App | Version | Description | Source |
 | --- | :---: | --- | --- |
-| [Arcane](https://getarcane.app) | v3.4.0 | Modern Docker management, designed for everyone. | [Github](https://github.com/getarcaneapp/arcane) |
+| [Arcane](https://getarcane.app) | v3.4.1 | Modern Docker management, designed for everyone. | [Github](https://github.com/getarcaneapp/arcane) |
 | [Crosswatch](https://crosswatch.app) | v0.16.5 | Connect your providers, track what you watch, keep everything in sync and protect your data. All in one self-hosted hub. | [Github](https://github.com/cenodude/CrossWatch) |
 | [Grimmory](https://grimmory.org) | v3.6.0 | A self-hosted library for your ebooks, comics, and audiobooks. | [Github](https://github.com/grimmory-tools/grimmory) |
 | [Muxarr](https://muxarr.app) | v0.9.23 | Clean up the audio and subtitle tracks in your media library | [Github](https://github.com/KirovAir/muxarr) |
