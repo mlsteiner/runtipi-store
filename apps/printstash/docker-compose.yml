@@ -8,8 +8,6 @@ services:
       options:
         max-size: "10m"
         max-file: "3"
-    ports:
-      - 3636:3636
     environment:
       VAULT_SETUP_MODE: trusted_network
       VAULT_CAMERA_ALLOWED_NETWORKS: ${VAULT_CAMERA_ALLOWED_NETWORKS-10.0.0.0/8,172.16.0.0/12,192.168.0.0/16,fc00::/7}
