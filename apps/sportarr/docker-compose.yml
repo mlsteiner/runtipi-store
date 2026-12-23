@@ -1,6 +1,6 @@
 services:
   sportarr:
-    image: sportarr/sportarr:4.1.14.1124
+    image: sportarr/sportarr:4.1.17.1127
     container_name: sportarr
     environment:
       - PUID=1000
