@@ -6,7 +6,8 @@ services:
     environment:
       NODE_ENV: production
       HOST: 0.0.0.0
-      PORT: 3000
+      PORT:
+        - ${APP_PORT}:3000
       TZ: ${TZ}
       DATABASE_URL: postgres://tracearr:${DB_PASSWORD}@timescale:5432/tracearr
       REDIS_URL: redis://redis:6379
