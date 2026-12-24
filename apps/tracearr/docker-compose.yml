@@ -1,7 +1,7 @@
 
 services:
   tracearr:
-    image: ghcr.io/connorgallopo/tracearr:latest
+    image: ghcr.io/connorgallopo/tracearr:v3.4.0
     restart: unless-stopped
     environment:
       NODE_ENV: production
@@ -28,7 +28,6 @@ services:
     x-runtipi:
       is_main: true
       internal_port: 3000
-
 
   timescale:
     image: timescale/timescaledb-ha:pg18.4-ts2.29.1
@@ -63,9 +62,6 @@ services:
 
     restart: unless-stopped
 
-volumes:
-  timescale_data:
-
   redis:
     image: redis:8-alpine
     command: redis-server --appendonly yes
@@ -80,6 +76,9 @@ volumes:
       retries: 5
 
     restart: unless-stopped
-      
+
+volumes:
+  timescale_data:
+
 x-runtipi:
   schema_version: 2
