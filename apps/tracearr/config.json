@@ -1,3 +1,4 @@
+
 {
   "name": "Tracearr",
   "id": "tracearr",
@@ -11,7 +12,7 @@
   ],
   "description": "Tracearr is a monitoring platform for Plex, Jellyfin, and Emby. Track streams in real-time, dig into playback analytics, and spot account sharing before it gets out of hand.",
   "tipi_version": 1,
-  "version": "v3.3.0",
+  "version": "v3.4.0",
   "source": "https://github.com/connorgallopo/tracearr",
   "website": "https://www.tracearr.com/",
   "exposable": true,
@@ -23,21 +24,29 @@
   "updated_at": 1796435171000,
   "dynamic_config": true,
   "form_fields": [
-      {
-          "type": "password",
-          "label": "JWT Secret",
-          "max": 64,
-          "min": 32,
-          "required": true,
-          "env_variable": "JWT_SECRET"
-      },
-      {
-          "type": "password",
-          "label": "Cookie Secret",
-          "max": 64,
-          "min": 32,
-          "required": true,
-          "env_variable": "COOKIE_SECRET"
-      }
+    {
+      "type": "password",
+      "label": "JWT Secret (64-character hexadecimal)",
+      "max": 64,
+      "min": 64,
+      "required": true,
+      "env_variable": "JWT_SECRET"
+    },
+    {
+      "type": "password",
+      "label": "Cookie Secret (64-character hexadecimal)",
+      "max": 64,
+      "min": 64,
+      "required": true,
+      "env_variable": "COOKIE_SECRET"
+    },
+    {
+      "type": "password",
+      "label": "Database Password",
+      "max": 64,
+      "min": 64,
+      "required": true,
+      "env_variable": "DB_PASSWORD"
+    }
   ]
 }

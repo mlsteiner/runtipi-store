@@ -33,7 +33,7 @@ https://github.com/mlsteiner/runtipi-store
 | App | Version | Latest Release | Description | Source |
 | --- | :---: | :---: | --- | --- |
 | [Scanopy](https://scanopy.net/) | v0.12.4 | ![GitHub release](https://img.shields.io/github/v/release/scanopy/scanopy?style=for-the-badge) | Network diagrams that update themselves | [Github](https://github.com/scanopy/scanopy) |
-| [Tracearr](https://tracearr.com/) | v3.3.0 |  | Real-time monitoring for Plex, Jellyfin, and Emby servers. Track streams, analyze playback, and detect account sharing from a single dashboard. | [Github](https://github.com/connorgallopo/tracearr) |
+| [Tracearr](https://tracearr.com/) | v3.4.0 |  | Real-time monitoring for Plex, Jellyfin, and Emby servers. Track streams, analyze playback, and detect account sharing from a single dashboard. | [Github](https://github.com/connorgallopo/tracearr) |
 
 ## Retired Apps ( Available from other stores )
 | App | Store | Description | Source |
