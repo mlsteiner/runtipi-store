@@ -29,6 +29,7 @@ services:
       is_main: true
       internal_port: 3000
 
+
   timescale:
     image: timescale/timescaledb-ha:pg18.4-ts2.29.1
     shm_size: 512mb
@@ -52,7 +53,7 @@ services:
       POSTGRES_DB: tracearr
 
     volumes:
-      - ${APP_DATA_DIR}/postgres:/home/postgres/pgdata/data
+      - timescale_data:/home/postgres/pgdata/data
 
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U tracearr"]
@@ -61,6 +62,9 @@ services:
       retries: 5
 
     restart: unless-stopped
+
+volumes:
+  timescale_data:
 
   redis:
     image: redis:8-alpine
@@ -76,6 +80,6 @@ services:
       retries: 5
 
     restart: unless-stopped
-
+      
 x-runtipi:
   schema_version: 2
