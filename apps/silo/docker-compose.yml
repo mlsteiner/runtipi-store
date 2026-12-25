@@ -1,0 +1,24 @@
+services:
+  silo:
+    image: ghcr.io/silo-server/silo-server:latest
+    container_name: silo
+    restart: unless-stopped
+    environment:
+      - TZ=${TZ:-UTC}
+      - PUID=${UID:-1000}
+      - PGID=${GID:-1000}
+      - PORT=8090
+      - SECRET_KEY=${SILO_SECRET_KEY}
+      - ENABLE_REDIS=true
+    volumes:
+      - ${APP_DATA_DIR}/config:/config
+      - ${SILO_MEDIA_ROOT:-${RUNTIPI_MEDIA_DIR}}:/mnt/media:ro
+    ports:
+      - "${APP_PORT}:8090/tcp"
+    x-runtipi:
+      is_main: true
+      internal_port: 8090
+      add_to_main_network: true
+
+x-runtipi:
+  schema_version: 2

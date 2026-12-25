@@ -1,0 +1,25 @@
+{
+  "name": "Silo",
+  "short_desc": "Self-hosted media server with Jellyfin-compatible APIs",
+  "description": "Self-hosted media streaming server for films, series, audiobooks, ebooks, podcasts, and manga with Go backend, React UI, and bundled PostgreSQL/Redis support.",
+  "categories": ["media"],
+  "port": 8090,
+  "dynamic_config": true,
+  "supported_architectures": ["arm64", "amd64"],
+  "form_fields": [
+    {
+      "type": "random",
+      "label": "Session Secret Key",
+      "env_variable": "SILO_SECRET_KEY",
+      "encoding": "base64",
+      "required": true
+    },
+    {
+      "type": "text",
+      "label": "Media Root Path on Host",
+      "env_variable": "SILO_MEDIA_ROOT",
+      "default": "/mnt/media",
+      "required": true
+    }
+  ]
+}
