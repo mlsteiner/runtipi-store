@@ -4,7 +4,11 @@
   "description": "Self-hosted media streaming server for films, series, audiobooks, ebooks, podcasts, and manga with Go backend, React UI, and bundled PostgreSQL/Redis support.",
   "categories": ["media"],
   "port": 8090,
+  "tipi_version": 1,
+  "version": "v1.0",
   "dynamic_config": true,
+  "created_at": 1798237974000,
+  "updated_at": 1798237974000,
   "supported_architectures": ["arm64", "amd64"],
   "form_fields": [
     {
