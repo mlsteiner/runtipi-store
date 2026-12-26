@@ -1,7 +1,13 @@
 {
   "name": "Silo",
+  "id": "silo",
+  "available": true,
+  "author": "Silo Server Members",
   "short_desc": "Self-hosted media server with Jellyfin-compatible APIs",
   "description": "Self-hosted media streaming server for films, series, audiobooks, ebooks, podcasts, and manga with Go backend, React UI, and bundled PostgreSQL/Redis support.",
+  "source": "https://github.com/Silo-Server/silo-server",
+  "website": "https://siloserver.org",
+  "exposable": true,
   "categories": ["media"],
   "port": 8090,
   "tipi_version": 1,
