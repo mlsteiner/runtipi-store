@@ -28,7 +28,7 @@ https://github.com/mlsteiner/runtipi-store
 | [Profilarr](https://dictionarry.dev/) | v2.3.1 | Configuration Management Platform for Radarr/Sonarr | [Github](https://github.com/Dictionarry-Hub/profilarr) |
 | [Scrob](https://scrob.app) | v2.43.2 | Your media. Tracked your way. Sync with Jellyfin, Plex, and Emby. Track watch history, ratings, and lists. Your own private Letterboxd + Trakt. | [Github](https://github.com/ellite/scrob) |
 | [Silo](https://siloserver.org) | v1.0 | A self-hosted media server for films, series, audiobooks, ebooks, podcasts, and manga. | [Github](https://github.com/Silo-Server/silo-server) |
-| [Sportarr](https://sportarr.net) | v4.1.17.1127 | Sports PVR for usenet and torrents. Like Sonarr & Radarr but for sports events. | [Github](https://github.com/Sportarr/Sportarr) |
+| [Sportarr](https://sportarr.net) | v4.1.18.1128 | Sports PVR for usenet and torrents. Like Sonarr & Radarr but for sports events. | [Github](https://github.com/Sportarr/Sportarr) |
 
 ## Unavailable Apps ( Installs fail )
 | App | Version | Latest Release | Description | Source |
