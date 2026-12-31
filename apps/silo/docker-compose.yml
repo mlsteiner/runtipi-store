@@ -1,6 +1,6 @@
 services:
   silo:
-    image: ghcr.io/silo-server/silo-server:latest
+    image: ghcr.io/silo-server/silo-server:0.24.2
     container_name: silo
     restart: unless-stopped
     environment:
