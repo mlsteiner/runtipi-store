@@ -5,8 +5,8 @@
   "dynamic_config": true,
   "port": 3636,
   "available": true,
-  "tipi_version": 1,
-  "version": "v0.17.1",
+  "tipi_version": 2,
+  "version": "v0.18.0",
   "categories": ["utilities"],
   "description": "A self-hosted 3D printing workspace. Keep models from local folders, NAS, and S3 in one library, preview meshes and G-code, plan costs and filament, and send tested revisions to your printers.",
   "short_desc": "From model library to printer.",
@@ -16,6 +16,6 @@
   "form_fields": [],
   "supported_architectures": ["arm64", "amd64"],
   "created_at": 1797647813000,
-  "updated_at": 1797647813000,
+  "updated_at": 1798741136000,
   "min_tipi_version": "4.5.0"
 }
