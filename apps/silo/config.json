@@ -10,11 +10,11 @@
   "exposable": true,
   "categories": ["media"],
   "port": 8090,
-  "tipi_version": 2,
-  "version": "v0.24.2",
+  "tipi_version": 3,
+  "version": "v0.24.3",
   "dynamic_config": true,
   "created_at": 1798237974000,
-  "updated_at": 1798741136000,
+  "updated_at": 1798833917000,
   "supported_architectures": ["arm64", "amd64"],
   "form_fields": [
     {
