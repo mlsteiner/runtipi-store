@@ -26,7 +26,7 @@ https://github.com/mlsteiner/runtipi-store
 | [Playerr](https://github.com/Maikboarder/Playerr) | v0.4.8 | Self-hosted game library manager and PVR inspired by Radarr and Sonarr. Automate your collection with intelligent scanning and rich metadata | [Github](https://github.com/Maikboarder/Playerr) |
 | [PrintStash](https://www.printstash.org/en/) | v0.18.0 | A self-hosted 3D printing workspace. Keep models from local folders, NAS, and S3 in one library, preview meshes and G-code, plan costs and filament, and send tested revisions to your printers. | [Github](https://github.com/xiao-villamor/PrintStash) |
 | [Profilarr](https://dictionarry.dev/) | v2.3.1 | Configuration Management Platform for Radarr/Sonarr | [Github](https://github.com/Dictionarry-Hub/profilarr) |
-| [Scrob](https://scrob.app) | v2.43.2 | Your media. Tracked your way. Sync with Jellyfin, Plex, and Emby. Track watch history, ratings, and lists. Your own private Letterboxd + Trakt. | [Github](https://github.com/ellite/scrob) |
+| [Scrob](https://scrob.app) | v2.45.0 | Your media. Tracked your way. Sync with Jellyfin, Plex, and Emby. Track watch history, ratings, and lists. Your own private Letterboxd + Trakt. | [Github](https://github.com/ellite/scrob) |
 | [Silo](https://siloserver.org) | v0.24.3 | A self-hosted media server for films, series, audiobooks, ebooks, podcasts, and manga. | [Github](https://github.com/Silo-Server/silo-server) |
 | [Sportarr](https://sportarr.net) | v4.1.18.1128 | Sports PVR for usenet and torrents. Like Sonarr & Radarr but for sports events. | [Github](https://github.com/Sportarr/Sportarr) |
 
